@@ -1,0 +1,12 @@
+{
+  "name": "Remix: Sassy Spark AI",
+  "description": "A witty, flirty, and sassy voice AI assistant that\u0027s more than just a search engine.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "voice_interaction",
+    "real_time_ai"
+  ]
+}
